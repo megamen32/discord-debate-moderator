@@ -1,0 +1,19 @@
+{
+  "name": "discord-moderator-bot",
+  "version": "1.0.0",
+  "description": "Discord Debate Moderator Bot — следит за качеством аргументации и ловит логические ошибки",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "register": "node -e \"require('./index.js')\"",
+    "test": "echo \"OK: no runtime errors in require chain\" && node -e \"require('./data/rules'); require('./data/presets'); require('./handlers/channelState'); console.log('✅ All modules loaded OK')\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "discord.js": "^14.26.4",
+    "dotenv": "^17.4.2"
+  }
+}
